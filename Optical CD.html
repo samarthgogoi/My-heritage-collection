@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Optical CD | Heritage Collection</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #e9edf2;
+    color: #263548;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #101e32, #34516f);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header .small {
+    color: #9ec7e8;
+    letter-spacing: 5px;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+header h1 {
+    font-size: 46px;
+    margin: 18px 0;
+}
+
+header p {
+    color: #c8d8e9;
+    font-size: 17px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1050px;
+    margin: 55px auto;
+    padding: 0 22px;
+}
+
+/* IMAGE GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.photo-card {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: 0 8px 22px #00000018;
+    text-align: center;
+}
+
+.photo-frame {
+    height: 340px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #e1e8f0;
+    border-radius: 9px;
+}
+
+.photo-frame img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.caption {
+    color: #637c98;
+    font-style: italic;
+    margin-top: 14px;
+    font-size: 14px;
+}
+
+/* PAST AND PRESENT */
+
+.section {
+    background: #ffffff;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #527da7;
+    box-shadow: 0 5px 18px #0000000d;
+    transition: transform 0.3s;
+}
+
+.section:hover {
+    transform: translateY(-3px);
+}
+
+.section h2 {
+    color: #315c84;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.section p {
+    line-height: 1.9;
+    font-size: 17px;
+    text-align: justify;
+}
+
+/* QUOTE */
+
+.quote {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 22px;
+    font-style: italic;
+    color: #315c84;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101e32;
+    color: #c8d8e9;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media(max-width: 650px) {
+    header h1 {
+        font-size: 35px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-frame {
+        height: 300px;
+    }
+
+    .section {
+        padding: 24px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="small">Heritage Collection</div>
+    <h1>Optical CD (Sony)</h1>
+    <p>A revolution that transformed the world of digital entertainment</p>
+</header>
+
+<div class="container">
+
+    <!-- IMAGE GALLERY -->
+
+    <div class="gallery">
+
+        <div class="photo-card">
+            <div class="photo-frame">
+                <img src="sony-cd.jpg"
+                     alt="Sony compact disc">
+            </div>
+            <div class="caption">
+                The Compact Disc — a revolution in music storage
+            </div>
+        </div>
+<div class="photo-card">
+    <div class="photo-frame">
+        <img src="sony-cd-2.jpg"
+             alt="Modern cloud storage">
+    </div>
+    <div class="caption">
+        Modern cloud storage — the evolution of digital storage
+    </div>
+</div>
+
+    <!-- PAST -->
+
+    <div class="section">
+        <h2>01. The Past</h2>
+
+        <p>
+        Compact Discs (CDs) became popular in the 1980s and revolutionised the way people stored and listened to music. Sony, along with Philips, played an important role in developing and popularising CD technology. CDs used optical technology, in which a laser read digital information stored on the disc. They offered better sound quality than cassette tapes and could store music, videos and other digital data. Sony also introduced portable CD players, making music more accessible.
+        </p>
+    </div>
+
+    <!-- PRESENT -->
+
+    <div class="section">
+        <h2>02. The Present</h2>
+
+        <p>
+        Today, CDs are used much less frequently because of streaming platforms, digital downloads and cloud storage. Most people listen to music through smartphones, computers and online applications. However, CDs are still used by music collectors, certain professionals and people who prefer physical copies of music. Sony's contribution to CD technology remains an important milestone in the history of digital entertainment.
+        </p>
+    </div>
+
+    <!-- QUOTE -->
+
+    <div class="quote">
+        "From spinning discs to streaming music, technology has changed how we listen."
+    </div>
+
+</div>
+
+<footer>
+    Heritage Collection | Preserving the Stories of the Past
+</footer>
+
+</body>
+</html>f
